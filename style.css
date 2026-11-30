@@ -672,7 +672,7 @@ header {
 }
 
 .heartbeat {
-    animation: hartslag 1s ease-in-out infinite;
+    animation: hartslag 2.5s infinite;
 }
 
 @keyframes hartslag {
